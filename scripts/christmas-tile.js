@@ -1,5 +1,5 @@
 (function () {
-  const CHRISTMAS_DATE = new Date("2026-12-19T00:00:00");
+  const CHRISTMAS_DATE = new Date("2027-12-17T00:00:00");
 
   function updateChristmasCountdown() {
     const now = new Date();
